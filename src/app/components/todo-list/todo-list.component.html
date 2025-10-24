@@ -1,0 +1,16 @@
+<div class="todo-container">
+  <h2>
+    {{ userId ? 'User ' + userId + ' Todo List' : 'All Todos' }}
+  </h2>
+
+  <ul *ngIf="todos.length; else noTodos">
+    <li *ngFor="let todo of todos" [class.completed]="todo.completed" [class.incomplete]="!todo.completed">
+      {{ todo.title }}
+    </li>
+  </ul>
+
+  <ng-template #noTodos>
+    <p>No todos found.</p>
+  </ng-template>
+</div>
+

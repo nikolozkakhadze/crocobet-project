@@ -1,0 +1,32 @@
+.todo-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+  h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      padding: 0.5rem 1rem;
+      border-bottom: 1px solid #ddd;
+      transition: background 0.2s;
+
+      &.completed {
+        background-color: #d4edda;
+        color: #155724;
+      }  &.incomplete {
+        background-color: #f8d7da; 
+        color: #721c24;
+      }
+    }
+  }
+}

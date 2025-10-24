@@ -1,0 +1,19 @@
+@if (isOpen()) {
+  <div class="modal-backdrop" (click)="close()"></div>
+
+  <div class="modal-window">
+    <div class="modal-header">
+      <h3>{{ post()?.title }}</h3>
+      <button class="close-btn" (click)="close()">×</button>
+    </div>
+
+    <div class="modal-body">
+      <p>{{ post()?.body }}</p>
+    </div>
+
+    <div class="modal-footer">
+      <button (click)="close()">Close</button>
+    </div>
+  </div>
+}
+

@@ -1,0 +1,15 @@
+.main-layout {
+  display: flex;
+  width: 100%;
+  min-height: calc(100vh - 120px); // subtract header/footer height if fixed
+}
+
+app-navigation {
+  flex: 0 0 220px; // fixed width for sidebar
+  height: 100vh;
+}
+
+.main-content {
+  flex: 1; // take remaining horizontal space
+  padding: 20px;
+}

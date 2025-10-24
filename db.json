@@ -1,0 +1,51 @@
+{
+    "users":[
+        {
+            "id":1,
+            "name":"John Doe",
+            "email":"johndoe@gmail.com",
+            "phone":"555555555",
+            "company":"Corocobet"
+        }
+    ],
+        "posts":[{
+            "id":1,
+            "userId":1,
+            "title":"Sample Post",
+            "body":"This is a sample post body."
+        },
+        {
+            "id":2,
+            "userId":3,
+            "title":"Another Post",
+            "body":"This is another sample post body."
+        }
+    ],"todos": [
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "Finish Angular project",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "Write unit tests",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 3,
+    "title": "Prepare presentation",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 4,
+    "title": "Call client",
+    "completed": true
+  }
+]
+
+    
+}

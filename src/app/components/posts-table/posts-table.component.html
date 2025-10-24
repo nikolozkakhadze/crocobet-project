@@ -1,0 +1,30 @@
+<div class="posts-container">
+  <h2 *ngIf="userId; else postsbyalluser ">Posts by user</h2>
+
+  <table class="posts-table" *ngIf="posts.length; else noPosts">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Description</th>
+        <th class="button">details</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let post of posts">
+        <td>{{ post.id }}</td>
+        <td>{{ post.title }}</td>
+        <td>{{ post.body }}</td>
+        <td><button (click)="openModal(post)">details</button></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #noPosts>
+    <p>No posts found for this user.</p>
+  </ng-template>
+    <ng-template #postsbyalluser>
+        <h2>All Posts</h2>
+    </ng-template>
+</div>
+<app-post-modal />
